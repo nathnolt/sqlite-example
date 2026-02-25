@@ -1,0 +1,15 @@
+<% it.title = 'Dashboard' %>
+<% layout("./base.html") %>
+
+<h1>Dashboard</h1>
+
+<p>Welcome to the dashboard, <%= it.user %></p>
+
+<h2>The count is at <%= it.data.count %></h2>
+
+<form action="/" method="POST">
+	<input type="hidden" name="action" value="increment">
+	<button>Increment</button>
+</form>
+
+</form>

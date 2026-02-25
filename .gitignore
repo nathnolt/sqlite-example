@@ -1,0 +1,4 @@
+main.db
+main.db-shm
+main.db-wal
+node_modules

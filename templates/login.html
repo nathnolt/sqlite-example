@@ -1,0 +1,24 @@
+<% it.title = 'Register / Log in' %>
+<% layout("./base.html") %>
+
+<h1>Register / Log in</h1>
+
+<form action="/" method="POST">
+	
+	<% if (it.error) { %>
+		<div class="error"><%= it.error %></div>
+	<% } %>
+	
+	<div class="mt2">
+		<label for="user">user</label>
+		<input id="user" type="text" name="user">
+	</div>
+	<div class="mt2">
+		<label for="pass">pass</label>
+		<input id="pass" type="password" name="password">
+	</div>
+	<div>
+		<button class="mt2">Submit</button>
+	</div>
+	
+</form>
